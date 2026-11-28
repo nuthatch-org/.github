@@ -4,9 +4,13 @@
 
 ```sh
 curl -fsSL https://nuthatch-indexer.com/install.sh | sh
-nuthatch init 0xA0b86991c6218b36c1D19D4a2e9Eb0cE3606eB48 --alias usdc --chain mainnet
+export PATH="$HOME/.local/bin:$PATH"
+mkdir weth-nest && cd weth-nest
+nuthatch init 0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2 --alias weth
 nuthatch dev --backfill 300
 ```
+
+The `export` lasts for this shell session; add the same line to `~/.bashrc` or `~/.zshrc` to keep it.
 
 **Also here**
 
